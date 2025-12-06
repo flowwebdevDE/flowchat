@@ -1,0 +1,222 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    background: linear-gradient(90deg, black, green);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    position: fixed;
+    width: 100vw;
+    background: #f0f2f559;
+    backdrop-filter: blur(10px);
+    color: white;
+    padding: 1rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+header button {
+    background: #0a7d3481;
+    border: solid 1px rgba(0, 0, 0, 0.408);
+    color: white;
+    padding: 0.5rem 0.8rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+#main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.hidden {
+    display: none;
+}
+
+#chatList,
+#contactsPage {
+    overflow-y: auto;
+    height: 100%;
+    margin-top: 70px;
+    padding: 0.5rem;
+}
+
+.chatItem,
+.contactItem {
+    display: flex;
+    align-items: center;
+    padding: 0.7rem;
+    gap: 0.5rem;
+    border: 1px solid #000000;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.873);
+    border-radius: 10px;
+    margin-bottom: 0.3rem;
+}
+
+.chatItem.selected {
+    background: #d9fdd3;
+}
+
+.chatItem img,
+.contactItem img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.chatInfo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.chatName {
+    font-weight: bold;
+}
+
+.chatLast {
+    font-size: 0.85rem;
+    color: gray;
+}
+
+#chatWindow {
+    margin-top: 70px;
+    margin-bottom: 70px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+}
+
+#messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.message {
+    padding: 0.7rem 1rem;
+    border-radius: 20px;
+    max-width: 75%;
+    word-wrap: break-word;
+    font-size: 0.95rem;
+    position: relative;
+}
+
+.message.self {
+    background: #dcf8c6;
+    align-self: flex-end;
+    border-bottom-right-radius: 5px;
+}
+
+.message.other {
+    background: white;
+    align-self: flex-start;
+    border-bottom-left-radius: 5px;
+}
+
+.timestamp {
+    font-size: 0.7rem;
+    color: gray;
+    text-align: right;
+    margin-top: 2px;
+}
+
+#chatInput {
+    position: fixed;
+    z-index: 1000;
+    bottom: 0;
+    width: 100vw;
+    display: flex;
+    padding: 0.5rem;
+    gap: 0.5rem;
+    background: #f0f2f559;
+    backdrop-filter: blur(10px);
+}
+
+#chatInput input {
+    flex: 1;
+    color: white;
+    border-radius: 20px;
+    border: 1px solid #000000;
+    background: rgba(0, 0, 0, 0.237);
+    padding: 0.7rem 1rem;
+    font-size: 1rem;
+}
+
+#chatInput button {
+    border-radius: 50%;
+    border: solid 1px rgba(0, 0, 0, 0.381);
+    width: 40px;
+    height: 40px;
+    background: #2531d3af;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    cursor: pointer;
+}
+
+#loginOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+}
+
+#loginBox {
+    background: rgba(0, 0, 0, 0.854);
+    padding: 2rem;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 90%;
+    max-width: 400px;
+}
+
+#loginBox input,
+#loginBox button {
+    background: rgba(255, 255, 255, 0.522);
+    color: rgb(255, 255, 255);
+    width: 100%;
+    padding: 0.7rem;
+    font-size: 1rem;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+#loginBox button {
+    border: none;
+    background: #25d366;
+    color: white;
+    cursor: pointer;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlowChat</title>
+<link rel="stylesheet" href="data/styles/main.css">
+</head>
+<body>
+
+<header>
+  <h1 style="font-size: 1.5em;">FlowChat<em style="font-size: 0.5em;"> beta 0.1</em></h1>
+  <div>
+    <button id="contactsBtn">Kontakte</button>
+    <button id="logoutBtn">Logout</button>
+  </div>
+</header>
+
+<div id="main">
+  <div id="chatList"></div>
+  <div id="contactsPage" class="hidden"></div>
+  <div id="chatWindow" class="hidden">
+    <div id="messages"></div>
+    <div id="chatInput">
+      <input type="text" id="msgInput" placeholder="Nachricht...">
+      <button id="sendBtn">&#9658;</button>
+    </div>
+  </div>
+</div>
+
+<div id="loginOverlay">
+  <div id="loginBox">
+    <h3>Login</h3>
+    <input type="text" id="loginUsername" placeholder="Benutzername">
+    <input type="password" id="loginPassword" placeholder="Passwort">
+    <button id="loginBtn">Login</button>
+    <p id="loginError" style="color:red;"></p>
+    <h4>Neuen Nutzer erstellen</h4>
+    <input type="text" id="newUsername" placeholder="Neuer Benutzername">
+    <input type="password" id="newPassword" placeholder="Passwort">
+    <button id="registerBtn">Registrieren</button>
+    <p id="registerError" style="color:red;"></p>
+    <p style="color: white; text-align: center; font-size: 0.7em; margin-top: 20px;">&copy; FlowChat - Version 0.1</p>
+  </div>
+</div>
+
+<script src="data/scripts/chat.js"></script>
+</body>
+</html>
